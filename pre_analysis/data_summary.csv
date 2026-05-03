@@ -1,0 +1,8 @@
+metric,value
+articles_used,22980
+journals_used,406
+year_min,2000
+year_max,2018
+clusters,10
+min_journal_articles,5
+tfidf_max_features,60000

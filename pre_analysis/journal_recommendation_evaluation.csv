@@ -1,0 +1,8 @@
+metric,value
+top_1_accuracy,0.6399042645778938
+top_3_accuracy,0.837467362924282
+top_5_accuracy,0.9023063533507397
+top_10_accuracy,0.9614882506527415
+train_articles,18384.0
+test_articles,4596.0
+evaluated_journals,406.0
